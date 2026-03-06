@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 1. [Vendor CPU Support](vendor-cpu-support)
 2. [Vendor GPU Support](vendor-gpu-support)
     -  [AMD - APUs/GPUs Support](amd-apus/gpus-support)
