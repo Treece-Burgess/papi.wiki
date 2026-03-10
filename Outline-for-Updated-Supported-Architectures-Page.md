@@ -12,7 +12,7 @@
 
 # Vendor GPU Support
 ## AMD - APUs/GPUs Support
-|             | `amd_smi` | `rocp_sdk` | rocm_smi | rocm |
+|             | `amd_smi` | `rocp_sdk` | `rocm_smi` | `rocm` |
 |-------------|-------------|-------------|-------------|-------------|
 | Supported Architectures | CDNA2, CDNA3 | CDNA3  | Filler | Filler |
 | Notable Devices | MI210, MI250X, MI300A | MI210, MI250X, MI300A | Filler | Filler |
