@@ -12,10 +12,12 @@
 
 # Vendor GPU Support
 ## AMD - APUs/GPUs Support
-|             | `amd_smi` | `rocp_sdk` |
-|-------------|-------------|-------------|
-| Supported Architectures | CDNA2, CDNA3 | CDNA3  |
-| Notable Devices | MI210, MI250X, MI300A | MI210, MI250X, MI300A |
+|             | `amd_smi` | `rocp_sdk` | rocm_smi | rocm |
+|-------------|-------------|-------------|-------------|-------------|
+| Supported Architectures | CDNA2, CDNA3 | CDNA3  | Filler | Filler |
+| Notable Devices | MI210, MI250X, MI300A | MI210, MI250X, MI300A | Filler | Filler |
+
+For further information on the `amd_smi` and `rocp_sdk` components please visit the GitHub Wiki pages [Hardware and Software Support - AMD_SMI Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-AMD_SMI-Component) and [Hardware and Software Support - ROCP_SDK Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-ROCP_SDK-Component) respectively.
 
 
 ## NVIDIA - GPUs Support
@@ -25,5 +27,4 @@
 | Supported Architectures | Kepler, Maxwell, Pascal, Volta, Ampere, Hopper, Blackwell |
 | Notable Devices | K80, M40, P100, V100, A100, H100, RTX 5080 |
 
-### Relavant Info
- - An important note to consider is that depending on your compute capability (cc) you will have an earliest Cuda Toolkit version that will be supported. Therefore, even though we have a lower bound of 11.4 that does not mean the architecture you are running on will successfully work with it. For example, for a cc of 9.0 the earliest Cuda Toolkit version that is supported is 11.8. For more on this topic, see the following post on the [NVIDIA Developers Forum](https://forums.developer.nvidia.com/t/minimum-required-cuda-version-by-gpu/276955).
+For further information on the `cuda` component please visit the GitHub Wiki Page [Hardware and Software Support - Cuda Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-Cuda-Component).
