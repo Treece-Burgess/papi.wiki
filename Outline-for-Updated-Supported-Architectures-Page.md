@@ -1,41 +1,67 @@
 # Table of Contents
-1. [Vendor CPU Support](#vendor-cpu-support)
-2. [Vendor GPU Support](#vendor-gpu-support)
-    - [AMD - APUs/GPU Support](#amd---apugpu-support)
-    - [NVIDIA - GPU Support](#nvidia---gpu-support)
-    - [Intel - GPU Support](#intel---gpu-support)
+1. [CPU Support](#cpu-support)
+2. [APU/GPU Support](#apugpu-support)
+    - [AMD](#amd)
+    - [NVIDIA](#nvidia)
+    - [Intel](#intel)
+3. [AI Accelerator Support](#ai-accelerator-support)
+4. [Network Support](#network-support)
+5. [Power/Energy Support](#powerenergy-support)
+6. [I/O Systems Support](#io-systems-support)
 
-$`{{\color{Darkorange}{\large \textsf{Note 1: Supported architectures are alphabetically listed.}}}}`\$ <br>
-$`{{\color{Darkorange}{\large \textsf{Note 2: Architectures listed have been tested or verified by the PAPI team.}}}}`\$
-
-# Vendor CPU Support
-|             | `perf_event`/`perf_event_uncore`| `topdown` |
+# CPU Support
+|             | `perf_event`/`perf_event_uncore` | `topdown`|
 |-------------|-------------| -------------|
-| AMD Architectures | Athlon, Family 10h - Family 1Ah, Opteron | ❌ |
-| ARM Architectures | ARM64, Cavium ThunderX, Cortex | ❌ |
-| IBM Architectures | Blue Gene L, Blue Gene P, Blue Gene Q, Power 5 - 10 | ❌ |
-| Intel Architectures | Broadwell (H/DE/EP), CascadeLake, Haswell (EP), IceLake, <br> Ivy Bridge (EP), Kabylake, Knights Corner, Knights Landing, <br> Knights Mill, Nehalem, Nehalem-EX, Sandy Bridge (EP), <br> SkyLake, Westmere, Westmere-EX| SapphireRapids  |
+| AMD CPUs | up-to Zen5 | <div align="center">:no_entry_sign:</div> | 
+| ARM CPUs | up-to ARMv8, ARMv9 (including Cortex and Neoverse series) | <div align="center">:no_entry_sign:</div>  |
+| IBM CPUs | up-to Power10 | <div align="center">:no_entry_sign:</div>  |
+| Intel Non-hybrid CPUs | up-to Granite Rapids| up-to Granite Rapids |
+| Intel Hybrid CPUs | up-to Raptor Lake| up-to Raptor Lake |
 
-# Vendor GPU Support
-## AMD - APU/GPU Support
-|             | `amd_smi` | `rocp_sdk` | `rocm_smi` | `rocm` |
+
+# APU/GPU Support
+## AMD
+|             | `rocm` | `rocm_smi` | `rocp_sdk` | `amd_smi` |
 |-------------|-------------|-------------|-------------|-------------|
-| Supported Architectures | CDNA2, CDNA3, GCN 5.1 | CDNA2, CDNA3, GCN 5.1  | CDNA, GCN 5.1 | CDNA, GCN 5.1 |
-| Notable Devices | MI210, MI250X, MI300A, Vega 20 | MI210, MI250X, MI300A, Vega 20 | MI100, Vega 20 | MI100, Vega 20 |
+| AMD APUs | up-to CDNA3 | up-to CDNA3 | up-to CDNA3 | up-to CDNA3|
+| AMD GPUs | up-to CDNA3 | up-to CDNA2 | up-to CDNA3 | up-to CDNA3 |
 
 For further information on the `amd_smi` and `rocp_sdk` components please visit the GitHub Wiki pages [Hardware and Software Support - AMD_SMI Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-AMD_SMI-Component) and [Hardware and Software Support - ROCP_SDK Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-ROCP_SDK-Component) respectively.
 
-## NVIDIA - GPU Support
+## NVIDIA
 
 |             | `cuda` |
 |-------------|-------------|
-| Supported Architectures | Kepler, Maxwell, Pascal, Volta, Ampere, Hopper, Blackwell |
-| Notable Devices | K80, M40, P100, V100, A100, H100, RTX 5080 |
+| NVIDIA GPUs | up-to Blackwell |
 
 For further information on the `cuda` component please visit the GitHub Wiki Page [Hardware and Software Support - Cuda Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-Cuda-Component).
 
-## Intel - GPU Support
+## Intel
 |             | `intel_gpu` |
 |-------------|-------------|
-| Supported Architectures | Xe HPG, Xe2 |
-| Notable Devices | A770, B580 |
+| Intel GPUs | up-to Xe2-HPG |
+
+# AI Accelerator Support
+|             | `gaudi2` |
+|-------------|-------------|
+| Intel Accelerators | up-to Gaudi2 |
+
+# Network Support
+|             | `cray_cassini` | `infiniband`|
+|-------------|-------------| -------------|
+| HPE Cray Interconnects | <div align="center">:white_check_mark:</div>  | <div align="center">:no_entry_sign:</div> | 
+| Infiniband Interconnects | <div align="center">:no_entry_sign:</div>  | <div align="center">:white_check_mark:</div> |
+
+The `cray_cassini` component was developed by HPE Cray; therefore, `cray_cassini` is not open source nor developed directly by the PAPI team. However, we list `cray_cassini` for completion.
+
+# Power/Energy Support
+|             | `rapl`| `nvml`|
+|-------------|-------------| -------------|
+| Intel Non-hybrid CPUs | up-to Emerald Rapids | <div align="center">:no_entry_sign:</div> | 
+| Intel Hybrid CPUs | up-to Raptor Lake | <div align="center">:no_entry_sign:</div> | 
+| NVIDIA GPUs | <div align="center">:no_entry_sign:</div>  | up-to Blackwell |
+
+# I/O Systems Support
+|             | `lustre` |
+|-------------|-------------|
+| Lustre Filesystem | <div align="center">:white_check_mark:</div> |
