@@ -52,6 +52,7 @@
 <table>
 
 # APU/GPU Performance Monitoring
+## AMD
 <table>
   <tr>
     <th>PAPI Component</th>
@@ -93,17 +94,34 @@
 For further information on the `amd_smi` and `rocp_sdk` components please visit the GitHub Wiki pages [Hardware and Software Support - AMD_SMI Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-AMD_SMI-Component) and [Hardware and Software Support - ROCP_SDK Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-ROCP_SDK-Component) respectively.
 
 ## NVIDIA
-
-|             | `cuda` |
-|-------------|-------------|
-| NVIDIA GPUs | up-to Blackwell |
+<table>
+  <tr>
+    <th>PAPI Component</th>
+    <th>Supported GPU Architectures</th>
+    <th>Latest Validated GPU</th>
+  </tr>
+  <tr>
+    <td><code>cuda</code></td>
+    <td>Blackwell</td>
+    <td>RTX Pro 6000</td>
+  </tr>
+<table>
 
 For further information on the `cuda` component please visit the GitHub Wiki Page [Hardware and Software Support - Cuda Component](https://github.com/icl-utk-edu/papi/wiki/Hardware-and-Software-Support-%E2%80%90-Cuda-Component).
 
 ## Intel
-|             | `intel_gpu` |
-|-------------|-------------|
-| Intel GPUs | up-to Xe2-HPG |
+<table>
+  <tr>
+    <th>PAPI Component</th>
+    <th>Supported GPU Architectures</th>
+    <th>Latest Validated GPU</th>
+  </tr>
+  <tr>
+    <td><code>intel_gpu</code></td>
+    <td>Xe2-HPG</td>
+    <td>Arc B580</td>
+  </tr>
+<table>
 
 # AI Accelerator Performance Monitoring
 <table>
