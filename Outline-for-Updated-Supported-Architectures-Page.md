@@ -12,10 +12,10 @@
 # CPU Performance Monitoring
 <table>
   <tr>
-    <th width="300">PAPI Component</th>
+    <th>PAPI Component</th>
     <th>Supported Architectures</th>
     <th>Latest Validated Generation</th>
-    <th width="350">Notes</th>
+    <th>Notes</th>
   </tr>
   <tr>
     <td rowspan="5" valign="top"><code>perf_event</code>/<code>perf_event_uncore</code></td>
@@ -161,7 +161,7 @@ For further information on the `cuda` component please visit the GitHub Wiki Pag
 # Power and Energy Monitoring
 <table>
   <tr>
-    <th width="175">PAPI Component</th>
+    <th>PAPI Component</th>
     <th>Supported Hardware</th>
     <th>Latest Validated Generation</th>
   </tr>
