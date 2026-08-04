@@ -97,7 +97,7 @@ For further information on the `amd_smi` and `rocp_sdk` components please visit 
 <table>
   <tr>
     <th>PAPI Component</th>
-    <th>Supported GPU Architectures</th>
+    <th>Supported Architectures</th>
     <th>Latest Validated GPU</th>
   </tr>
   <tr>
@@ -113,7 +113,7 @@ For further information on the `cuda` component please visit the GitHub Wiki Pag
 <table>
   <tr>
     <th>PAPI Component</th>
-    <th>Supported GPU Architectures</th>
+    <th>Supported Architectures</th>
     <th>Latest Validated GPU</th>
   </tr>
   <tr>
@@ -134,7 +134,7 @@ For further information on the `cuda` component please visit the GitHub Wiki Pag
   <tr>
     <td><code>gaudi2</code></td>
     <td>Intel Gaudi2</td>
-    <td>Intel Gaudi2</td>
+    <td>Gaudi2</td>
     <td>Hardware performance counters through the SPMU interface</td>
   </tr>
 <table>
