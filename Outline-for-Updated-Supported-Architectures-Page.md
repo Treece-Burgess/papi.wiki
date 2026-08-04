@@ -12,16 +12,16 @@
 # CPU Performance Monitoring
 <table>
   <tr>
-    <th>PAPI Component</th>
+    <th width="300">PAPI Component</th>
     <th>Supported Architectures</th>
     <th>Latest Validated Generation</th>
-    <th>Notes</th>
+    <th width="350">Notes</th>
   </tr>
   <tr>
-    <td rowspan="5"><code>perf_event</code>/<code>perf_event_uncore</code></td>
+    <td rowspan="5" valign="top"><code>perf_event</code>/<code>perf_event_uncore</code></td>
     <td>AMD CPUs</td>
     <td>Zen 5</td>
-    <td rowspan="5">Hardware performance counters</td>
+    <td rowspan="5" valign="top">Hardware performance counters</td>
   </tr>
   <tr>
     <td>ARM CPUs</td>
@@ -161,12 +161,12 @@ For further information on the `cuda` component please visit the GitHub Wiki Pag
 # Power and Energy Monitoring
 <table>
   <tr>
-    <th>PAPI Component</th>
+    <th width="175">PAPI Component</th>
     <th>Supported Hardware</th>
     <th>Latest Validated Generation</th>
   </tr>
   <tr>
-    <td rowspan="2"><code>rapl</code></td>
+    <td rowspan="2" valign="top"><code>rapl</code></td>
     <td>Intel non-hybrid CPUs</td>
     <td>Granite Rapids</td>
   </tr>
